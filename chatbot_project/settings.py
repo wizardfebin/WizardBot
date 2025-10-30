@@ -44,6 +44,8 @@ if not ALLOWED_HOSTS:
 CSRF_TRUSTED_ORIGINS = [
     "https://*.replit.dev",
     "https://*.repl.co",
+    "https://wizardbot-b5b86.wasmer.app",
+    "https://qjh9iec3n6xv.id.wasmer.app",
 ]
 CSRF_TRUSTED_ORIGINS += env_list("CSRF_TRUSTED_ORIGINS", "")
 
